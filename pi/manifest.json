@@ -1,0 +1,33 @@
+{
+  "id": "pi",
+  "name": "Pi",
+  "version": "0.57.1",
+  "description": "Pi coding runtime packaged for Arx tool packs (includes sidecar resources).",
+  "assets": {
+    "linux-x86_64": {
+      "archivePath": "dist/pi-linux-x86_64.zip",
+      "sha256": "4dcad784db81eb9a708996c6a3798c7475d3430e5eeb32f22cbd91d68a778d9d",
+      "executable": "pi"
+    },
+    "linux-aarch64": {
+      "archivePath": "dist/pi-linux-aarch64.zip",
+      "sha256": "d21ee58e92d8413d993ba4ac015d4140105aae4ecf253c33f07bfb5a4bd35496",
+      "executable": "pi"
+    },
+    "macos-x86_64": {
+      "archivePath": "dist/pi-macos-x86_64.zip",
+      "sha256": "f3fedf41d80edad4905b6be6c73c7dc48d4cdf0654e8ac138ec9d69d64ec6cc6",
+      "executable": "pi"
+    },
+    "macos-aarch64": {
+      "archivePath": "dist/pi-macos-aarch64.zip",
+      "sha256": "9f28c33ac37f61ab8877c5b34fb4e521a47ca2df84691229f7b066f9d5d5365b",
+      "executable": "pi"
+    },
+    "windows-x86_64": {
+      "archivePath": "dist/pi-windows-x86_64.zip",
+      "sha256": "8a348b729cee2869e0bff535bc5ab7e74ca65f91c28b4d78718c9fc9c0ac36a2",
+      "executable": "pi.exe"
+    }
+  }
+}

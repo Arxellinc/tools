@@ -1,0 +1,33 @@
+{
+  "id": "codex",
+  "name": "Codex",
+  "version": "0.114.0",
+  "description": "OpenAI Codex CLI runtime packaged for Arx tool packs.",
+  "assets": {
+    "linux-x86_64": {
+      "archivePath": "dist/codex-linux-x86_64.zip",
+      "sha256": "3c2fc7e9d40fe2cebba4e7d85adcfe26ddfe5df94bca5926c91233044e5a5749",
+      "executable": "codex"
+    },
+    "linux-aarch64": {
+      "archivePath": "dist/codex-linux-aarch64.zip",
+      "sha256": "b2b83447e9df6ac0bc2dd219678483ff20f6383501e29461580be10e09708934",
+      "executable": "codex"
+    },
+    "macos-x86_64": {
+      "archivePath": "dist/codex-macos-x86_64.zip",
+      "sha256": "9e9af08c30da6a95a9905c4cddcacd4d9ffb2fede5184d8ff280af8cc82accac",
+      "executable": "codex"
+    },
+    "macos-aarch64": {
+      "archivePath": "dist/codex-macos-aarch64.zip",
+      "sha256": "3691462911dc7065840eba6426b055644f928c437007c1b28fbd1275d6af6a51",
+      "executable": "codex"
+    },
+    "windows-x86_64": {
+      "archivePath": "dist/codex-windows-x86_64.zip",
+      "sha256": "6af4fb31d751274eb1e16488ec583db1421df4ae9bfcdfe79b94c2b1d9f662e7",
+      "executable": "codex.exe"
+    }
+  }
+}
